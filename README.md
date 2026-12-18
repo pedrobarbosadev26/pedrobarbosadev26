@@ -7,7 +7,7 @@
   <b>`システム開発者`</b>
   <samp>
       <br>
-      Hi there! I'm <b>Felipe Barbosa</b>
+      Hi there! I'm <b>Pedro Barbosa</b>
   </samp>
 </div>
 
